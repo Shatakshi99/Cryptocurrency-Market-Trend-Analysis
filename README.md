@@ -124,8 +124,7 @@ The Python automation generates:
 
 ## Author
 
-Shatakshi Khadgaye
-Srushti Mehakarkar
+Shatakshi Khadgaye & Srushti Mehakarkar
 
 Aspiring Data Analyst
 
