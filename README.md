@@ -125,6 +125,7 @@ The Python automation generates:
 ## Author
 
 Shatakshi Khadgaye
+Srushti Mehakarkar
 
 Aspiring Data Analyst
 
